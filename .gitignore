@@ -132,6 +132,14 @@ crashlytics-build.properties
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
 
 # UI Toolkit auto generated files
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+.env.*
+!.env.example
 /UIElementsSchema/
 
 # Auto-generated cache in Assets folder
